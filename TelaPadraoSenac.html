@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: lightgrey;
+            padding: 10px; 
+        }
+
+        main {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo {
+            width: 13vw;
+            height: 9vh;
+        }
+
+        header {
+            width: 100%;
+            height: 10vh;
+            background-color: white;
+            border-radius: 10px 10px 0px 0px;
+            display: flex;
+            align-items: center;
+            padding-left: 15px;
+        }
+
+        footer {
+            width: 100%;
+            height: 7vh;
+            background-color: #004A8C;
+            border-radius: 0px 0px 10px 10px;
+            margin-top: auto;
+        }
+
+        .conteudo {
+            flex: 1;         
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 15px 0; 
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            width: 99%;
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        p {
+            color: darkgray;
+            font-size: larger;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <header>
+            <img src="thumbnail.png" alt="logo" class="logo">
+        </header>
+
+        <div class="conteudo">
+            <div class="card">
+                <p>Sem dados para exibir aqui!</p>
+            </div>
+        </div>
+
+        <footer>
+        </footer>
+    </main>
+</body>
+
+</html>
